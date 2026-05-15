@@ -1,0 +1,79 @@
+ALPHA/
+├── public/
+│   ├── models/
+│   │   └── luxury-car.glb
+│   ├── textures/
+│   │   ├── carbon.jpg
+│   │   ├── rain-normal.jpg
+│   │   └── showroom-hdr.hdr
+│   ├── sounds/
+│   │   ├── engine-start.mp3
+│   │   ├── rain.mp3
+│   │   └── ambient-night.mp3
+│   └── images/
+│       ├── hero-car.png
+│       └── interior.jpg
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Footer.jsx
+│   │   ├── hero/
+│   │   │   └── Hero.jsx
+│   │   ├── showroom/
+│   │   │   ├── CarViewer.jsx
+│   │   │   ├── CarModel.jsx
+│   │   │   ├── RainMode.jsx
+│   │   │   ├── DayNightToggle.jsx
+│   │   │   └── VRShowroom.jsx
+│   │   ├── dashboard/
+│   │   │   ├── PerformanceStats.jsx
+│   │   │   └── DriveModes.jsx
+│   │   ├── ai/
+│   │   │   ├── AIAssistant.jsx
+│   │   │   └── CarRecommendation.jsx
+│   │   ├── voice/
+│   │   │   └── VoiceControl.jsx
+│   │   ├── multiplayer/
+│   │   │   ├── ShowroomRoom.jsx
+│   │   │   ├── LiveUsers.jsx
+│   │   │   └── ChatPanel.jsx
+│   │   └── motion/
+│   │       ├── Loader.jsx
+│   │       └── ScrollReveal.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Showroom.jsx
+│   │   └── Experience.jsx
+│   ├── hooks/
+│   │   ├── useVoiceCommands.js
+│   │   ├── useGyroscope.js
+│   │   ├── useRainMode.js
+│   │   └── useSocket.js
+│   ├── data/
+│   │   ├── cars.js
+│   │   └── specs.js
+│   ├── utils/
+│   │   ├── animations.js
+│   │   └── aiLogic.js
+│   ├── styles/
+│   │   └── globals.css
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── server/
+│   ├── socket/
+│   │   └── showroomSocket.js
+│   ├── routes/
+│   │   └── aiRoutes.js
+│   ├── controllers/
+│   │   └── aiController.js
+│   ├── server.js
+│   └── package.json
+│
+├── package.json
+├── tailwind.config.js
+└── README.md
